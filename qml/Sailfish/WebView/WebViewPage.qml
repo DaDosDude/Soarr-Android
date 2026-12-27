@@ -1,0 +1,2 @@
+import Sailfish.Silica
+Page { }
